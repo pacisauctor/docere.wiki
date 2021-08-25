@@ -1,0 +1,4 @@
+- Modelo Relacional
+- Diagrama de Clases
+- Casos de Uso
+- (Link de base de datos)
